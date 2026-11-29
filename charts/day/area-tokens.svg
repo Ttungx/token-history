@@ -92,5 +92,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <circle class="dot" cx="165.9" cy="115.1" r="3.5" fill="var(--primary)"/>
 <text class="t" x="165.9" y="105.1" font-size="11.5" font-weight="600" text-anchor="middle">135M</text>
 </g>
-<text class="tm" x="28" y="366" font-size="10.5">Generated 2026-11-28 12:00 UTC</text>
+<text class="tm" x="28" y="366" font-size="10.5">Generated 2026-11-29 12:30 UTC</text>
 </svg>
