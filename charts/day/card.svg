@@ -21,7 +21,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <g class="b">
 <text class="tm" x="48" y="58" font-size="10.5" letter-spacing="2.5">LAST 30 DAYS · TOKENS</text>
 <text class="ts" x="46" y="122" font-size="58" font-weight="700">0.59B</text>
-<text class="t2" x="48" y="150" font-size="13">≈ $146 API-equivalent</text>
+<text class="t2" x="48" y="150" font-size="13">≈ $143 API-equivalent</text>
 </g>
 <line class="axis" x1="400" y1="46" x2="400" y2="150"/>
 <g class="b" style="animation-delay:120ms">
@@ -41,10 +41,10 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="b" style="animation-delay:320ms">
 <path class="s-claude" d="M48.0,176.0 H48.0 V185.0 H48.0 V176.0 Z"/>
-<path class="s-codex" d="M50.0,176.0 H636.2 V185.0 H50.0 V176.0 Z"/>
-<path class="s-opencode" d="M638.2,176.0 H662.2 V185.0 H638.2 V176.0 Z"/>
-<path class="s-pi" d="M664.2,176.0 H783.7 V185.0 H664.2 V176.0 Z"/>
-<path class="s-zcode" d="M785.7,176.0 H831.9 V185.0 H785.7 V176.0 Z"/>
+<path class="s-codex" d="M50.0,176.0 H634.6 V185.0 H50.0 V176.0 Z"/>
+<path class="s-opencode" d="M636.6,176.0 H660.6 V185.0 H636.6 V176.0 Z"/>
+<path class="s-pi" d="M662.6,176.0 H783.9 V185.0 H662.6 V176.0 Z"/>
+<path class="s-zcode" d="M785.9,176.0 H831.9 V185.0 H785.9 V176.0 Z"/>
 <path class="s-cline" d="M833.9,176.0 H833.9 V185.0 H833.9 V176.0 Z"/>
 <path class="s-workbuddy" d="M835.9,176.0 H836.0 A0.0,0.0 0 0 1 836.0,176.0 V185.0 A0.0,0.0 0 0 1 836.0,185.0 H835.9 V176.0 Z"/>
 <circle class="s-codex" cx="202.0" cy="203" r="4"/>
@@ -52,11 +52,11 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <circle class="s-opencode" cx="314.0" cy="203" r="4"/>
 <text class="t2" x="332.0" y="207" font-size="11" text-anchor="middle">opencode 3%</text>
 <circle class="s-pi" cx="426.0" cy="203" r="4"/>
-<text class="t2" x="444.0" y="207" font-size="11" text-anchor="middle">pi 15%</text>
+<text class="t2" x="444.0" y="207" font-size="11" text-anchor="middle">pi 16%</text>
 <circle class="s-zcode" cx="538.0" cy="203" r="4"/>
 <text class="t2" x="556.0" y="207" font-size="11" text-anchor="middle">ZCode 6%</text>
 <circle class="s-workbuddy" cx="762.0" cy="203" r="4"/>
 <text class="t2" x="780.0" y="207" font-size="11" text-anchor="middle">WorkBuddy 0%</text>
 </g>
-<text class="tm" x="48" y="226" font-size="10">Generated 2026-11-30 12:00 UTC</text>
+<text class="tm" x="48" y="226" font-size="10">Generated 2026-12-01 12:00 UTC</text>
 </svg>
