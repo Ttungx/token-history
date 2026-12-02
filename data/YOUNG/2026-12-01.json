@@ -1,0 +1,81 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-02T12:00:25Z",
+  "date": "2026-12-01",
+  "host": "YOUNG",
+  "sources": {
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 854016,
+      "costUSD": 0.735168,
+      "input": 242478,
+      "models": {
+        "auto/gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 854016,
+          "input": 242478,
+          "output": 16481,
+          "reasoningOutput": 8757,
+          "total": 1112975
+        }
+      },
+      "output": 16481,
+      "reasoningOutput": 8757,
+      "total": 1112975
+    },
+    "pi": {
+      "cacheCreation": 0,
+      "cacheRead": 20730624,
+      "costUSD": 0.867455,
+      "input": 681339,
+      "models": {
+        "[pi] auto/deepseek-v4.1-flash": {
+          "cacheCreation": 0,
+          "cacheRead": 19519232,
+          "costUSD": 0.425707,
+          "input": 538518,
+          "output": 106264,
+          "total": 20164014
+        },
+        "[pi] auto/gpt-6.2-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 60544,
+          "costUSD": 0.079564,
+          "input": 60186,
+          "output": 618,
+          "total": 121348
+        },
+        "[pi] auto/gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 1150848,
+          "costUSD": 0.362185,
+          "input": 82635,
+          "output": 8183,
+          "total": 1241666
+        }
+      },
+      "output": 115065,
+      "total": 21527028
+    },
+    "zcode": {
+      "cacheCreation": 0,
+      "cacheRead": 277120,
+      "costUSD": 0.0,
+      "input": 36260,
+      "models": {
+        "auto/deepseek-v4.1-flash": {
+          "cacheCreation": 0,
+          "cacheRead": 277120,
+          "costUSD": 0.0,
+          "input": 36260,
+          "output": 5142,
+          "total": 318522
+        }
+      },
+      "output": 5142,
+      "total": 318522
+    }
+  },
+  "status": "final",
+  "timezone": "Asia/Shanghai"
+}
