@@ -19,7 +19,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </style>
 <rect class="bg" width="880" height="396"/>
 <text class="tt" x="28" y="36" font-size="17">DAILY TOKENS</text>
-<text class="sub" x="28" y="57" font-size="11">NOV 03 - DEC 02, 2026 / 490M TOKENS OVER 30 DAYS / 1PX = 2.0M</text>
+<text class="sub" x="28" y="57" font-size="11">NOV 03 - DEC 02, 2026 / 551M TOKENS OVER 30 DAYS / 1PX = 5.0M</text>
 <rect class="px s-claude" x="28" y="68" width="8" height="8"/>
 <text class="t2" x="42" y="76" font-size="12" font-family="var(--fm)">Claude Code</text>
 <rect class="px s-codex" x="136" y="68" width="8" height="8"/>
@@ -65,13 +65,13 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <text class="tm" x="66" y="344" font-size="10.5" text-anchor="end">0</text>
 <line class="gridp" x1="76" y1="290" x2="852" y2="290"/>
-<text class="tm" x="66" y="294" font-size="10.5" text-anchor="end">20M</text>
+<text class="tm" x="66" y="294" font-size="10.5" text-anchor="end">50M</text>
 <line class="gridp" x1="76" y1="240" x2="852" y2="240"/>
-<text class="tm" x="66" y="244" font-size="10.5" text-anchor="end">40M</text>
+<text class="tm" x="66" y="244" font-size="10.5" text-anchor="end">100M</text>
 <line class="gridp" x1="76" y1="190" x2="852" y2="190"/>
-<text class="tm" x="66" y="194" font-size="10.5" text-anchor="end">60M</text>
+<text class="tm" x="66" y="194" font-size="10.5" text-anchor="end">150M</text>
 <line class="gridp" x1="76" y1="140" x2="852" y2="140"/>
-<text class="tm" x="66" y="144" font-size="10.5" text-anchor="end">80M</text>
+<text class="tm" x="66" y="144" font-size="10.5" text-anchor="end">200M</text>
 <line class="axp" x1="76" y1="341" x2="852" y2="341"/>
 <g class="col" style="animation-delay:0ms">
 <rect class="px s-codex" x="80" y="332" width="8" height="8"/>
@@ -87,31 +87,9 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-codex" x="80" y="282" width="8" height="8"/>
 <rect class="px s-codex" x="90" y="282" width="8" height="8"/>
 <rect class="px s-codex" x="80" y="272" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="272" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="262" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="262" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="252" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="252" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="242" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="242" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="232" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="232" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="222" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="222" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="212" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="212" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="202" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="202" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="192" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="192" width="8" height="8"/>
-<rect class="px s-codex" x="80" y="182" width="8" height="8"/>
-<rect class="px s-codex" x="90" y="182" width="8" height="8"/>
-<rect class="px s-opencode" x="80" y="172" width="8" height="8"/>
-<rect class="px s-pi" x="90" y="172" width="8" height="8"/>
-<rect class="px s-pi" x="80" y="162" width="8" height="8"/>
-<rect class="px s-pi" x="90" y="162" width="8" height="8"/>
-<rect class="px s-pi" x="80" y="152" width="8" height="8"/>
-<rect class="px s-pi" x="90" y="152" width="8" height="8"/>
+<rect class="px s-opencode" x="90" y="272" width="8" height="8"/>
+<rect class="px s-pi" x="80" y="262" width="8" height="8"/>
+<rect class="px s-pi" x="90" y="262" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:18ms">
 <rect class="px s-codex" x="106" y="332" width="8" height="8"/>
@@ -121,18 +99,9 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-codex" x="106" y="312" width="8" height="8"/>
 <rect class="px s-codex" x="116" y="312" width="8" height="8"/>
 <rect class="px s-codex" x="106" y="302" width="8" height="8"/>
-<rect class="px s-codex" x="116" y="302" width="8" height="8"/>
-<rect class="px s-codex" x="106" y="292" width="8" height="8"/>
-<rect class="px s-codex" x="116" y="292" width="8" height="8"/>
-<rect class="px s-codex" x="106" y="282" width="8" height="8"/>
-<rect class="px s-codex" x="116" y="282" width="8" height="8"/>
-<rect class="px s-codex" x="106" y="272" width="8" height="8"/>
-<rect class="px s-codex" x="116" y="272" width="8" height="8"/>
-<rect class="px s-codex" x="106" y="262" width="8" height="8"/>
-<rect class="px s-codex" x="116" y="262" width="8" height="8"/>
-<rect class="px s-opencode" x="106" y="252" width="8" height="8"/>
-<rect class="px s-pi" x="116" y="252" width="8" height="8"/>
-<rect class="px s-workbuddy" x="106" y="242" width="8" height="8"/>
+<rect class="px s-opencode" x="116" y="302" width="8" height="8"/>
+<rect class="px s-pi" x="106" y="292" width="8" height="8"/>
+<rect class="px s-workbuddy" x="116" y="292" width="8" height="8"/>
 </g>
 <text class="tm" x="115" y="359" font-size="10.5" text-anchor="middle" font-family="var(--fm)">11/04</text>
 <g class="col" style="animation-delay:36ms">
@@ -148,34 +117,11 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-codex" x="142" y="292" width="8" height="8"/>
 <rect class="px s-codex" x="132" y="282" width="8" height="8"/>
 <rect class="px s-codex" x="142" y="282" width="8" height="8"/>
-<rect class="px s-codex" x="132" y="272" width="8" height="8"/>
-<rect class="px s-codex" x="142" y="272" width="8" height="8"/>
-<rect class="px s-codex" x="132" y="262" width="8" height="8"/>
-<rect class="px s-codex" x="142" y="262" width="8" height="8"/>
-<rect class="px s-codex" x="132" y="252" width="8" height="8"/>
-<rect class="px s-codex" x="142" y="252" width="8" height="8"/>
-<rect class="px s-codex" x="132" y="242" width="8" height="8"/>
-<rect class="px s-codex" x="142" y="242" width="8" height="8"/>
-<rect class="px s-codex" x="132" y="232" width="8" height="8"/>
-<rect class="px s-codex" x="142" y="232" width="8" height="8"/>
-<rect class="px s-codex" x="132" y="222" width="8" height="8"/>
-<rect class="px s-codex" x="142" y="222" width="8" height="8"/>
-<rect class="px s-codex" x="132" y="212" width="8" height="8"/>
-<rect class="px s-codex" x="142" y="212" width="8" height="8"/>
-<rect class="px s-codex" x="132" y="202" width="8" height="8"/>
-<rect class="px s-codex" x="142" y="202" width="8" height="8"/>
-<rect class="px s-opencode" x="132" y="192" width="8" height="8"/>
-<rect class="px s-opencode" x="142" y="192" width="8" height="8"/>
-<rect class="px s-opencode" x="132" y="182" width="8" height="8"/>
-<rect class="px s-opencode" x="142" y="182" width="8" height="8"/>
-<rect class="px s-opencode" x="132" y="172" width="8" height="8"/>
-<rect class="px s-pi" x="142" y="172" width="8" height="8"/>
-<rect class="px s-pi" x="132" y="162" width="8" height="8"/>
-<rect class="px s-pi" x="142" y="162" width="8" height="8"/>
-<rect class="px s-pi" x="132" y="152" width="8" height="8"/>
-<rect class="px s-pi" x="142" y="152" width="8" height="8"/>
-<rect class="px s-pi" x="132" y="142" width="8" height="8"/>
-<rect class="px s-pi" x="142" y="142" width="8" height="8"/>
+<rect class="px s-opencode" x="132" y="272" width="8" height="8"/>
+<rect class="px s-opencode" x="142" y="272" width="8" height="8"/>
+<rect class="px s-pi" x="132" y="262" width="8" height="8"/>
+<rect class="px s-pi" x="142" y="262" width="8" height="8"/>
+<rect class="px s-pi" x="132" y="252" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:54ms">
 <rect class="px s-codex" x="158" y="332" width="8" height="8"/>
@@ -193,31 +139,8 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-codex" x="158" y="272" width="8" height="8"/>
 <rect class="px s-codex" x="168" y="272" width="8" height="8"/>
 <rect class="px s-codex" x="158" y="262" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="262" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="252" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="252" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="242" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="242" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="232" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="232" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="222" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="222" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="212" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="212" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="202" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="202" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="192" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="192" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="182" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="182" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="172" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="172" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="162" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="162" width="8" height="8"/>
-<rect class="px s-codex" x="158" y="152" width="8" height="8"/>
-<rect class="px s-codex" x="168" y="152" width="8" height="8"/>
-<rect class="px s-opencode" x="158" y="142" width="8" height="8"/>
-<rect class="px s-pi" x="168" y="142" width="8" height="8"/>
+<rect class="px s-opencode" x="168" y="262" width="8" height="8"/>
+<rect class="px s-pi" x="158" y="252" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:72ms">
 <rect class="px s-codex" x="183" y="332" width="8" height="8"/>
@@ -226,32 +149,19 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-codex" x="193" y="322" width="8" height="8"/>
 <rect class="px s-codex" x="183" y="312" width="8" height="8"/>
 <rect class="px s-codex" x="193" y="312" width="8" height="8"/>
-<rect class="px s-codex" x="183" y="302" width="8" height="8"/>
-<rect class="px s-codex" x="193" y="302" width="8" height="8"/>
-<rect class="px s-codex" x="183" y="292" width="8" height="8"/>
-<rect class="px s-codex" x="193" y="292" width="8" height="8"/>
-<rect class="px s-codex" x="183" y="282" width="8" height="8"/>
-<rect class="px s-codex" x="193" y="282" width="8" height="8"/>
-<rect class="px s-codex" x="183" y="272" width="8" height="8"/>
-<rect class="px s-codex" x="193" y="272" width="8" height="8"/>
-<rect class="px s-codex" x="183" y="262" width="8" height="8"/>
-<rect class="px s-opencode" x="193" y="262" width="8" height="8"/>
+<rect class="px s-opencode" x="183" y="302" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:90ms">
 <rect class="px s-codex" x="209" y="332" width="8" height="8"/>
-<rect class="px s-codex" x="219" y="332" width="8" height="8"/>
 </g>
 <text class="tm" x="218" y="359" font-size="10.5" text-anchor="middle" font-family="var(--fm)">11/08</text>
 <g class="col" style="animation-delay:108ms">
 <rect class="px s-pi" x="235" y="332" width="8" height="8"/>
 <rect class="px s-pi" x="245" y="332" width="8" height="8"/>
-<rect class="px s-pi" x="235" y="322" width="8" height="8"/>
-<rect class="px s-pi" x="245" y="322" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:126ms">
 <rect class="px s-opencode" x="261" y="332" width="8" height="8"/>
 <rect class="px s-pi" x="271" y="332" width="8" height="8"/>
-<rect class="px s-pi" x="261" y="322" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:144ms">
 <rect class="px s-pi" x="287" y="332" width="8" height="8"/>
@@ -259,8 +169,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <g class="col" style="animation-delay:162ms">
 <rect class="px s-opencode" x="313" y="332" width="8" height="8"/>
 <rect class="px s-opencode" x="323" y="332" width="8" height="8"/>
-<rect class="px s-opencode" x="313" y="322" width="8" height="8"/>
-<rect class="px s-pi" x="323" y="322" width="8" height="8"/>
+<rect class="px s-pi" x="313" y="322" width="8" height="8"/>
 </g>
 <text class="tm" x="322" y="359" font-size="10.5" text-anchor="middle" font-family="var(--fm)">11/12</text>
 <g class="col" style="animation-delay:180ms">
@@ -268,12 +177,6 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-pi" x="349" y="332" width="8" height="8"/>
 <rect class="px s-pi" x="339" y="322" width="8" height="8"/>
 <rect class="px s-pi" x="349" y="322" width="8" height="8"/>
-<rect class="px s-pi" x="339" y="312" width="8" height="8"/>
-<rect class="px s-pi" x="349" y="312" width="8" height="8"/>
-<rect class="px s-pi" x="339" y="302" width="8" height="8"/>
-<rect class="px s-pi" x="349" y="302" width="8" height="8"/>
-<rect class="px s-pi" x="339" y="292" width="8" height="8"/>
-<rect class="px s-pi" x="349" y="292" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:216ms">
 <rect class="px s-pi" x="390" y="332" width="8" height="8"/>
@@ -285,25 +188,11 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-zcode" x="390" y="302" width="8" height="8"/>
 <rect class="px s-zcode" x="400" y="302" width="8" height="8"/>
 <rect class="px s-zcode" x="390" y="292" width="8" height="8"/>
-<rect class="px s-zcode" x="400" y="292" width="8" height="8"/>
-<rect class="px s-zcode" x="390" y="282" width="8" height="8"/>
-<rect class="px s-zcode" x="400" y="282" width="8" height="8"/>
-<rect class="px s-zcode" x="390" y="272" width="8" height="8"/>
-<rect class="px s-zcode" x="400" y="272" width="8" height="8"/>
-<rect class="px s-zcode" x="390" y="262" width="8" height="8"/>
-<rect class="px s-zcode" x="400" y="262" width="8" height="8"/>
-<rect class="px s-zcode" x="390" y="252" width="8" height="8"/>
-<rect class="px s-zcode" x="400" y="252" width="8" height="8"/>
-<rect class="px s-zcode" x="390" y="242" width="8" height="8"/>
-<rect class="px s-zcode" x="400" y="242" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:234ms">
 <rect class="px s-opencode" x="416" y="332" width="8" height="8"/>
 <rect class="px s-pi" x="426" y="332" width="8" height="8"/>
 <rect class="px s-pi" x="416" y="322" width="8" height="8"/>
-<rect class="px s-pi" x="426" y="322" width="8" height="8"/>
-<rect class="px s-pi" x="416" y="312" width="8" height="8"/>
-<rect class="px s-pi" x="426" y="312" width="8" height="8"/>
 </g>
 <text class="tm" x="425" y="359" font-size="10.5" text-anchor="middle" font-family="var(--fm)">11/16</text>
 <g class="col" style="animation-delay:270ms">
@@ -321,21 +210,16 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="col" style="animation-delay:360ms">
 <rect class="px s-pi" x="597" y="332" width="8" height="8"/>
-<rect class="px s-pi" x="607" y="332" width="8" height="8"/>
-<rect class="px s-pi" x="597" y="322" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:378ms">
 <rect class="px s-pi" x="623" y="332" width="8" height="8"/>
-<rect class="px s-pi" x="633" y="332" width="8" height="8"/>
 </g>
 <text class="tm" x="632" y="359" font-size="10.5" text-anchor="middle" font-family="var(--fm)">11/24</text>
 <g class="col" style="animation-delay:396ms">
 <rect class="px s-pi" x="649" y="332" width="8" height="8"/>
-<rect class="px s-pi" x="659" y="332" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:414ms">
 <rect class="px s-pi" x="675" y="332" width="8" height="8"/>
-<rect class="px s-pi" x="685" y="332" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:432ms">
 <rect class="px s-pi" x="701" y="332" width="8" height="8"/>
@@ -344,14 +228,9 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <g class="col" style="animation-delay:486ms">
 <rect class="px s-codex" x="778" y="332" width="8" height="8"/>
 <rect class="px s-codex" x="788" y="332" width="8" height="8"/>
-<rect class="px s-codex" x="778" y="322" width="8" height="8"/>
-<rect class="px s-codex" x="788" y="322" width="8" height="8"/>
-<rect class="px s-codex" x="778" y="312" width="8" height="8"/>
-<rect class="px s-pi" x="788" y="312" width="8" height="8"/>
-<rect class="px s-pi" x="778" y="302" width="8" height="8"/>
-<rect class="px s-pi" x="788" y="302" width="8" height="8"/>
-<rect class="px s-pi" x="778" y="292" width="8" height="8"/>
-<rect class="px s-zcode" x="788" y="292" width="8" height="8"/>
+<rect class="px s-pi" x="778" y="322" width="8" height="8"/>
+<rect class="px s-pi" x="788" y="322" width="8" height="8"/>
+<rect class="px s-zcode" x="778" y="312" width="8" height="8"/>
 </g>
 <g class="col" style="animation-delay:504ms">
 <rect class="px s-codex" x="804" y="332" width="8" height="8"/>
@@ -360,15 +239,9 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-pi" x="814" y="322" width="8" height="8"/>
 <rect class="px s-pi" x="804" y="312" width="8" height="8"/>
 <rect class="px s-pi" x="814" y="312" width="8" height="8"/>
-<rect class="px s-pi" x="804" y="302" width="8" height="8"/>
-<rect class="px s-pi" x="814" y="302" width="8" height="8"/>
-<rect class="px s-pi" x="804" y="292" width="8" height="8"/>
-<rect class="px s-pi" x="814" y="292" width="8" height="8"/>
-<rect class="px s-pi" x="804" y="282" width="8" height="8"/>
-<rect class="px s-pi" x="814" y="282" width="8" height="8"/>
-<rect class="px s-zcode" x="804" y="272" width="8" height="8"/>
+<rect class="px s-zcode" x="804" y="302" width="8" height="8"/>
 </g>
-<g class="col wip" style="animation-delay:522ms">
+<g class="col" style="animation-delay:522ms">
 <rect class="px s-pi" x="830" y="332" width="8" height="8"/>
 <rect class="px s-pi" x="840" y="332" width="8" height="8"/>
 <rect class="px s-pi" x="830" y="322" width="8" height="8"/>
@@ -393,15 +266,8 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <rect class="px s-pi" x="840" y="232" width="8" height="8"/>
 <rect class="px s-pi" x="830" y="222" width="8" height="8"/>
 <rect class="px s-pi" x="840" y="222" width="8" height="8"/>
-<rect class="px s-pi" x="830" y="212" width="8" height="8"/>
-<rect class="px s-pi" x="840" y="212" width="8" height="8"/>
-<rect class="px s-pi" x="830" y="202" width="8" height="8"/>
-<rect class="px s-pi" x="840" y="202" width="8" height="8"/>
-<rect class="px s-pi" x="830" y="192" width="8" height="8"/>
-<rect class="px s-pi blink" x="840" y="192" width="8" height="8"/>
 </g>
 <text class="tm" x="839" y="359" font-size="10.5" text-anchor="middle" font-family="var(--fm)">12/02</text>
-<text class="tn" x="141" y="134" font-size="11" font-weight="700" text-anchor="middle">79M</text>
-<text class="tn" x="839" y="184" font-size="11" font-weight="700" text-anchor="middle">59M</text>
-<text class="tm" x="28" y="382" font-size="10.5">Generated 2026-12-02 12:00 UTC</text>
+<text class="tn" x="839" y="214" font-size="11" font-weight="700" text-anchor="middle">119M</text>
+<text class="tm" x="28" y="382" font-size="10.5">Generated 2026-12-03 12:00 UTC</text>
 </svg>
