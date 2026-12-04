@@ -1,0 +1,36 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-04T12:00:12Z",
+  "date": "2026-12-03",
+  "host": "YOUNG",
+  "sources": {
+    "pi": {
+      "cacheCreation": 0,
+      "cacheRead": 9150720,
+      "costUSD": 2.763657,
+      "input": 527405,
+      "models": {
+        "[pi] baizhi/kimi-k3.1-pro": {
+          "cacheCreation": 0,
+          "cacheRead": 4628480,
+          "costUSD": 1.961696,
+          "input": 321365,
+          "output": 39327,
+          "total": 4989172
+        },
+        "[pi] stepcode/step-5": {
+          "cacheCreation": 0,
+          "cacheRead": 4522240,
+          "costUSD": 0.801961,
+          "input": 206040,
+          "output": 53221,
+          "total": 4781501
+        }
+      },
+      "output": 92548,
+      "total": 9770673
+    }
+  },
+  "status": "final",
+  "timezone": "Asia/Shanghai"
+}
