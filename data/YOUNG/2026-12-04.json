@@ -1,28 +1,36 @@
 {
   "ccusageVersion": "20.0.24",
-  "collectedAt": "2026-12-04T12:00:12Z",
+  "collectedAt": "2026-12-05T12:00:13Z",
   "date": "2026-12-04",
   "host": "YOUNG",
   "sources": {
     "pi": {
       "cacheCreation": 0,
-      "cacheRead": 13674496,
-      "costUSD": 2.184939,
-      "input": 612808,
+      "cacheRead": 53676288,
+      "costUSD": 8.107693,
+      "input": 1479901,
       "models": {
+        "[pi] auto/gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 13165824,
+          "costUSD": 2.302972,
+          "input": 165060,
+          "output": 65627,
+          "total": 13396511
+        },
         "[pi] stepcode/step-5": {
           "cacheCreation": 0,
-          "cacheRead": 13674496,
-          "costUSD": 2.184939,
-          "input": 612808,
-          "output": 75808,
-          "total": 14363112
+          "cacheRead": 40510464,
+          "costUSD": 5.804721,
+          "input": 1314841,
+          "output": 162531,
+          "total": 41987836
         }
       },
-      "output": 75808,
-      "total": 14363112
+      "output": 228158,
+      "total": 55384347
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }

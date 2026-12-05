@@ -1,0 +1,36 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-05T12:00:13Z",
+  "date": "2026-12-05",
+  "host": "YOUNG",
+  "sources": {
+    "pi": {
+      "cacheCreation": 0,
+      "cacheRead": 21518336,
+      "costUSD": 3.49838,
+      "input": 696458,
+      "models": {
+        "[pi] auto/gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 3700736,
+          "costUSD": 0.897686,
+          "input": 126121,
+          "output": 27537,
+          "total": 3854394
+        },
+        "[pi] stepcode/step-5": {
+          "cacheCreation": 0,
+          "cacheRead": 17817600,
+          "costUSD": 2.600694,
+          "input": 570337,
+          "output": 92073,
+          "total": 18480010
+        }
+      },
+      "output": 119610,
+      "total": 22334404
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
