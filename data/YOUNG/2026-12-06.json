@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-06T12:00:13Z",
+  "date": "2026-12-06",
+  "host": "YOUNG",
+  "sources": {
+    "zcode": {
+      "cacheCreation": 0,
+      "cacheRead": 1900032,
+      "costUSD": 0.0,
+      "input": 1984235,
+      "models": {
+        "auto/step-5": {
+          "cacheCreation": 0,
+          "cacheRead": 1900032,
+          "costUSD": 0.0,
+          "input": 1984235,
+          "output": 10512,
+          "total": 3894779
+        }
+      },
+      "output": 10512,
+      "total": 3894779
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
