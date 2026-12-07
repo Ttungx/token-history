@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-07T12:00:13Z",
+  "date": "2026-12-07",
+  "host": "YOUNG",
+  "sources": {
+    "pi": {
+      "cacheCreation": 0,
+      "cacheRead": 26273280,
+      "costUSD": 3.352253,
+      "input": 533943,
+      "models": {
+        "[pi] stepcode/step-5": {
+          "cacheCreation": 0,
+          "cacheRead": 26273280,
+          "costUSD": 3.352253,
+          "input": 533943,
+          "output": 70734,
+          "total": 26877957
+        }
+      },
+      "output": 70734,
+      "total": 26877957
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
