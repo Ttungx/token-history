@@ -1,28 +1,47 @@
 {
   "ccusageVersion": "20.0.24",
-  "collectedAt": "2026-12-07T12:00:13Z",
+  "collectedAt": "2026-12-08T12:00:13Z",
   "date": "2026-12-07",
   "host": "YOUNG",
   "sources": {
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 6994304,
+      "costUSD": 2.260444,
+      "input": 378452,
+      "models": {
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 6994304,
+          "input": 378452,
+          "output": 80411,
+          "reasoningOutput": 27322,
+          "total": 7453167
+        }
+      },
+      "output": 80411,
+      "reasoningOutput": 27322,
+      "total": 7453167
+    },
     "pi": {
       "cacheCreation": 0,
-      "cacheRead": 26273280,
-      "costUSD": 3.352253,
-      "input": 533943,
+      "cacheRead": 26290688,
+      "costUSD": 3.372577,
+      "input": 552116,
       "models": {
         "[pi] stepcode/step-5": {
           "cacheCreation": 0,
-          "cacheRead": 26273280,
-          "costUSD": 3.352253,
-          "input": 533943,
-          "output": 70734,
-          "total": 26877957
+          "cacheRead": 26290688,
+          "costUSD": 3.372577,
+          "input": 552116,
+          "output": 70886,
+          "total": 26913690
         }
       },
-      "output": 70734,
-      "total": 26877957
+      "output": 70886,
+      "total": 26913690
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
