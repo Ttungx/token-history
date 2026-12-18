@@ -1,0 +1,76 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-18T12:00:14Z",
+  "date": "2026-12-18",
+  "host": "YOUNG",
+  "sources": {
+    "pi": {
+      "cacheCreation": 0,
+      "cacheRead": 217876562,
+      "costUSD": 15.556895,
+      "input": 15264297,
+      "models": {
+        "[pi] auto/deepseek-v4.1-flash": {
+          "cacheCreation": 0,
+          "cacheRead": 157424768,
+          "costUSD": 11.302329,
+          "input": 11545376,
+          "output": 5613952,
+          "total": 174584096
+        },
+        "[pi] aws-quick/smart": {
+          "cacheCreation": 0,
+          "cacheRead": 32914,
+          "costUSD": 0.0,
+          "input": 63507,
+          "output": 2558,
+          "total": 98979
+        },
+        "[pi] blue/gpt-6.3-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 0,
+          "costUSD": 0.002266,
+          "input": 6110,
+          "output": 361,
+          "total": 6471
+        },
+        "[pi] group/ds-1024": {
+          "cacheCreation": 0,
+          "cacheRead": 1131200,
+          "costUSD": 0.027495,
+          "input": 72880,
+          "output": 21949,
+          "total": 1226029
+        },
+        "[pi] group/ds-1214": {
+          "cacheCreation": 0,
+          "cacheRead": 54715776,
+          "costUSD": 1.524292,
+          "input": 2972372,
+          "output": 1523815,
+          "total": 59211963
+        },
+        "[pi] group/kimi-k3.1-pro": {
+          "cacheCreation": 0,
+          "cacheRead": 4570624,
+          "costUSD": 2.700513,
+          "input": 602009,
+          "output": 58237,
+          "total": 5230870
+        },
+        "[pi] workbuddy-ai/deepseek-v4.1-flash-sg": {
+          "cacheCreation": 0,
+          "cacheRead": 1280,
+          "costUSD": 0.0,
+          "input": 2043,
+          "output": 411,
+          "total": 3734
+        }
+      },
+      "output": 7221283,
+      "total": 240362142
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
