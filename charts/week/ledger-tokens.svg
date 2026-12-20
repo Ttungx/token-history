@@ -35,8 +35,8 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="t2" x="428" y="73" font-size="12">WorkBuddy</text>
 <line class="grid" x1="28" y1="128" x2="848" y2="128"/>
 <text class="t2" x="28" y="116.0" font-size="12.5">Dec 14 – 20</text>
-<path class="s-pi wip" d="M186.0,105.5 H296.8 A6.0,6.0 0 0 1 302.8,111.5 V112.5 A6.0,6.0 0 0 1 296.8,118.5 H186.0 A6.0,6.0 0 0 1 180.0,112.5 V111.5 A6.0,6.0 0 0 1 186.0,105.5 Z"/>
-<text class="tm" x="848" y="116.0" font-size="12" text-anchor="end">280M *</text>
+<path class="s-pi wip" d="M186.0,105.5 H299.9 A6.0,6.0 0 0 1 305.9,111.5 V112.5 A6.0,6.0 0 0 1 299.9,118.5 H186.0 A6.0,6.0 0 0 1 180.0,112.5 V111.5 A6.0,6.0 0 0 1 186.0,105.5 Z"/>
+<text class="tm" x="848" y="116.0" font-size="12" text-anchor="end">287M *</text>
 <line class="grid" x1="28" y1="160" x2="848" y2="160"/>
 <text class="t2" x="28" y="148.0" font-size="12.5">Dec 07 – 13</text>
 <path class="s-codex" d="M182.9,137.5 H185.7 V150.5 H182.9 A2.9,2.9 0 0 1 180.0,147.6 V140.4 A2.9,2.9 0 0 1 182.9,137.5 Z"/>
@@ -135,5 +135,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <path class="s-cline" d="M426.9,585.5 H437.3 V598.5 H426.9 V585.5 Z"/>
 <path class="s-workbuddy" d="M439.3,585.5 H439.7 A0.4,0.4 0 0 1 440.2,585.9 V598.1 A0.4,0.4 0 0 1 439.7,598.5 H439.3 V585.5 Z"/>
 <text class="tm" x="848" y="596.0" font-size="12" text-anchor="end">588M</text>
-<text class="tm" x="28" y="638" font-size="10.5">Generated 2026-12-19 12:00 UTC</text>
+<text class="tm" x="28" y="638" font-size="10.5">Generated 2026-12-20 12:00 UTC</text>
 </svg>
