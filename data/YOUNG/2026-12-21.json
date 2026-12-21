@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-21T12:00:43Z",
+  "date": "2026-12-21",
+  "host": "YOUNG",
+  "sources": {
+    "pi": {
+      "cacheCreation": 0,
+      "cacheRead": 133120,
+      "costUSD": 0.012872,
+      "input": 32790,
+      "models": {
+        "[pi] auto/deepseek-v4.1-flash": {
+          "cacheCreation": 0,
+          "cacheRead": 133120,
+          "costUSD": 0.012872,
+          "input": 32790,
+          "output": 1753,
+          "total": 167663
+        }
+      },
+      "output": 1753,
+      "total": 167663
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
