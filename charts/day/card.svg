@@ -21,7 +21,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <g class="b">
 <text class="tm" x="48" y="58" font-size="10.5" letter-spacing="2.5">LAST 30 DAYS · TOKENS</text>
 <text class="ts" x="46" y="122" font-size="58" font-weight="700">0.69B</text>
-<text class="t2" x="48" y="150" font-size="13">≈ $53.6 API-equivalent</text>
+<text class="t2" x="48" y="150" font-size="13">≈ $53.7 API-equivalent</text>
 </g>
 <line class="axis" x1="400" y1="46" x2="400" y2="150"/>
 <g class="b" style="animation-delay:120ms">
@@ -31,7 +31,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="b" style="animation-delay:210ms">
 <text class="tm" x="590" y="64" font-size="10" letter-spacing="1.8">DAILY AVG</text>
-<text class="ts" x="590" y="100" font-size="26" font-weight="700">27M</text>
+<text class="ts" x="590" y="100" font-size="26" font-weight="700">28M</text>
 <text class="tm" x="590" y="122" font-size="11">per active day</text>
 </g>
 <g class="b" style="animation-delay:300ms">
@@ -41,10 +41,10 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="b" style="animation-delay:320ms">
 <path class="s-claude" d="M48.0,176.0 H48.0 V185.0 H48.0 V176.0 Z"/>
-<path class="s-codex" d="M50.0,176.0 H79.6 V185.0 H50.0 V176.0 Z"/>
-<path class="s-opencode" d="M81.6,176.0 H81.6 V185.0 H81.6 V176.0 Z"/>
-<path class="s-pi" d="M83.6,176.0 H828.9 V185.0 H83.6 V176.0 Z"/>
-<path class="s-zcode" d="M830.9,176.0 H834.0 V185.0 H830.9 V176.0 Z"/>
+<path class="s-codex" d="M50.0,176.0 H79.5 V185.0 H50.0 V176.0 Z"/>
+<path class="s-opencode" d="M81.5,176.0 H81.5 V185.0 H81.5 V176.0 Z"/>
+<path class="s-pi" d="M83.5,176.0 H829.0 V185.0 H83.5 V176.0 Z"/>
+<path class="s-zcode" d="M831.0,176.0 H834.0 V185.0 H831.0 V176.0 Z"/>
 <path class="s-cline" d="M836.0,176.0 H836.0 V185.0 H836.0 V176.0 Z"/>
 <path class="s-workbuddy" d="M838.0,176.0 H838.0 V185.0 H838.0 V176.0 Z"/>
 <circle class="s-codex" cx="202.0" cy="203" r="4"/>
@@ -54,5 +54,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <circle class="s-zcode" cx="538.0" cy="203" r="4"/>
 <text class="t2" x="556.0" y="207" font-size="11" text-anchor="middle">ZCode 1%</text>
 </g>
-<text class="tm" x="48" y="226" font-size="10">Generated 2026-12-22 12:00 UTC</text>
+<text class="tm" x="48" y="226" font-size="10">Generated 2026-12-23 12:00 UTC</text>
 </svg>
