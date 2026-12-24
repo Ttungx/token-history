@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-24T12:00:16Z",
+  "date": "2026-12-24",
+  "host": "YOUNG",
+  "sources": {
+    "pi": {
+      "cacheCreation": 0,
+      "cacheRead": 5666880,
+      "costUSD": 0.06958,
+      "input": 118840,
+      "models": {
+        "[pi] group/ds-1214": {
+          "cacheCreation": 0,
+          "cacheRead": 5666880,
+          "costUSD": 0.06958,
+          "input": 118840,
+          "output": 58717,
+          "total": 5844437
+        }
+      },
+      "output": 58717,
+      "total": 5844437
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
