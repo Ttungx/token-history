@@ -1,15 +1,23 @@
 {
   "ccusageVersion": "20.0.24",
-  "collectedAt": "2026-12-24T12:00:16Z",
+  "collectedAt": "2026-12-25T12:00:15Z",
   "date": "2026-12-24",
   "host": "YOUNG",
   "sources": {
     "pi": {
       "cacheCreation": 0,
-      "cacheRead": 5666880,
-      "costUSD": 0.06958,
-      "input": 118840,
+      "cacheRead": 14897984,
+      "costUSD": 0.084344,
+      "input": 670313,
       "models": {
+        "[pi] auto/deepseek-v4.1-flash": {
+          "cacheCreation": 0,
+          "cacheRead": 443648,
+          "costUSD": 0.014764,
+          "input": 22194,
+          "output": 4167,
+          "total": 470009
+        },
         "[pi] group/ds-1214": {
           "cacheCreation": 0,
           "cacheRead": 5666880,
@@ -17,12 +25,20 @@
           "input": 118840,
           "output": 58717,
           "total": 5844437
+        },
+        "[pi] group/kimi-k3.2-flash": {
+          "cacheCreation": 0,
+          "cacheRead": 8787456,
+          "costUSD": 0.0,
+          "input": 529279,
+          "output": 190877,
+          "total": 9507612
         }
       },
-      "output": 58717,
-      "total": 5844437
+      "output": 253761,
+      "total": 15822058
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }

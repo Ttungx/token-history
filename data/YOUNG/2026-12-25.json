@@ -1,0 +1,36 @@
+{
+  "ccusageVersion": "20.0.24",
+  "collectedAt": "2026-12-25T12:00:15Z",
+  "date": "2026-12-25",
+  "host": "YOUNG",
+  "sources": {
+    "pi": {
+      "cacheCreation": 0,
+      "cacheRead": 53660864,
+      "costUSD": 0.573808,
+      "input": 669984,
+      "models": {
+        "[pi] auto/deepseek-v4.1-flash": {
+          "cacheCreation": 0,
+          "cacheRead": 7116288,
+          "costUSD": 0.17324,
+          "input": 168163,
+          "output": 60814,
+          "total": 7345265
+        },
+        "[pi] group/ds-1214": {
+          "cacheCreation": 0,
+          "cacheRead": 46544576,
+          "costUSD": 0.400568,
+          "input": 501821,
+          "output": 309435,
+          "total": 47355832
+        }
+      },
+      "output": 370249,
+      "total": 54701097
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
